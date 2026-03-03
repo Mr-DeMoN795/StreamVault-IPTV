@@ -4,6 +4,10 @@ Android IPTV application built with Kotlin + Jetpack Compose.
 
 This repository contains the full Android Studio project at repository root.
 
+## Screenshot
+
+![StreamVault Home Screen](docs/images/home-screen.png)
+
 ## Highlights
 
 - Multi-provider IPTV support (Xtream Codes + M3U)
