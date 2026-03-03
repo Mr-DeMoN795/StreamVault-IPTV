@@ -23,3 +23,7 @@ Thumbs.db
 
 # Kotlin/Java
 *.iml
+
+# Local release assets
+Release/
+
