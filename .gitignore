@@ -1,2 +1,25 @@
+# IDE
 .idea/
+.vscode/
 
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Android / Gradle generated
+**/.gradle/
+**/.gradle-user-home/
+**/.kotlin/
+**/build/
+**/captures/
+**/.externalNativeBuild/
+**/.cxx/
+
+# Local environment
+**/local.properties
+
+# Kotlin/Java
+*.iml
