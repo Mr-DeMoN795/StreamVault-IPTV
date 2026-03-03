@@ -2,9 +2,7 @@
 
 Android IPTV application built with Kotlin + Jetpack Compose.
 
-This repository contains:
-- `StreamVault IPTV/`: full Android Studio project
-- `StreamVault IPTV.zip`: packaged snapshot archive
+This repository contains the full Android Studio project at repository root.
 
 ## Highlights
 
@@ -28,23 +26,22 @@ This repository contains:
 ## Project Layout
 
 ```text
-StreamVault IPTV/
-  app/
-  gradle/
-  gradlew
-  settings.gradle.kts
+app/
+gradle/
+gradlew
+settings.gradle.kts
 ```
 
 ## Getting Started
 
-1. Open `StreamVault IPTV` in Android Studio.
+1. Open this repository in Android Studio.
 2. Let Gradle sync complete.
-3. Configure Google Cloud OAuth/Drive access (see `StreamVault IPTV/README.md`).
+3. Configure Google Cloud OAuth/Drive access (see app docs/config files).
 4. Run on device or emulator.
 
 ## Build & Test
 
-From `StreamVault IPTV/`:
+From repository root:
 
 ```bash
 ./gradlew assembleDebug
@@ -64,5 +61,5 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for workflow and PR expectations.
 
 ## Notes
 
-- Large binary archives (like `StreamVault IPTV.zip`) are kept intentionally.
+- Large binary archives should be published as GitHub Release assets.
 - For binaries over 100 MB, use Git LFS.

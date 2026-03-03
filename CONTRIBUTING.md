@@ -19,7 +19,7 @@
 
 ## Development Setup
 
-1. Open `StreamVault IPTV/` in Android Studio.
+1. Open the repository root in Android Studio.
 2. Sync Gradle.
 3. Configure Google Cloud OAuth/Drive details if testing backup features.
 4. Run app and tests.
